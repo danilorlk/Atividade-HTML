@@ -1,0 +1,125 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%; 
+    width: 100%;
+	background-color: oklch(85.142% 0.0001 271.152);
+}    
+
+header > div{
+    float: left;
+    height: 80px;
+    /*border: 2px black solid;*/
+    background-color: oklch(52.553% 0.00201 324.217);
+    padding-top: 15px;
+    font-size: small;
+    margin-top: 20px;
+    box-sizing: border-box;
+   
+}
+#logo{
+    width: 32%;
+    margin-left: 20px;
+    box-sizing: border-box;
+    padding-left: 100px;
+    
+}
+#menu{
+    width: 33%;
+    text-align: center;
+
+}
+#login{
+    width: 32%;
+    margin-right: 20px;
+    box-sizing: border-box;
+    text-align: end;
+    padding-right: 100px;
+}
+
+
+
+#banner{
+    height: 332px;
+    background-color: oklch(52.553% 0.00201 324.217);
+    padding: 10px;
+    
+    
+    
+}
+
+#conteudo{
+    height: 180px;
+    background-color: oklch(52.553% 0.00201 324.217);
+    
+}
+
+#Titulodosite, #imagem{
+    float: left; 
+    /*width: 46%; */
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: small;
+    background-color:oklch(52.553% 0.00201 324.217);
+    margin-top: 40px;
+    height: 190px;
+    margin-bottom: 20px;
+    padding-top: 95px;
+}
+
+#Titulodosite{
+    margin-left: 11px;
+    width: 48%;
+   
+}
+#imagem{
+    margin-right: 20px;
+    width: 49%;
+    margin-right: 20px;
+}
+#secao1, #secao2, #secao3{
+    height: 140px;
+    float: left; 
+    width: 30%; 
+    margin: 0 1.5%; 
+    background-color: oklch(52.553% 0.00201 324.217);
+    padding: 35px;
+    box-sizing: border-box;
+    margin-top: 20px;
+    font-size: small;
+    text-align: center;
+    padding-top: 70px;
+
+}
+#clear{
+    clear: both;
+}
+
+footer{
+    display: flex;
+    background-color: oklch(30.956% 0.0018 286.009);
+    height: 101px;
+    gap: 15px;
+    width: 100vw;
+
+    
+
+}
+#rodape1, #rodape2, #rodape4{
+    width: 30%;
+    height: 70px;
+    background-color: oklch(52.553% 0.00201 324.217);
+    text-align: center;
+    margin-top: 15px;
+    box-sizing: border-box;
+    padding-top: 30px;
+    font-size: small;
+    
+}
+#rodape1{
+    margin-left: 15px;
+}
+#rodape4{
+    margin-right: 15px;
+}
